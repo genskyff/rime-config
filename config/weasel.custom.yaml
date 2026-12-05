@@ -6,6 +6,8 @@ patch:
       ascii_mode: true
     windowsterminal.exe:
       ascii_mode: true
+    mintty.exe:
+      ascii_mode: true
     pwsh.exe:
       ascii_mode: true
     powershell.exe:
