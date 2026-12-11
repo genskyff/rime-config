@@ -15,7 +15,7 @@ patch:
       ascii_mode: true
     com.docker.docker:
       ascii_mode: true
-    com.tinycast.app:
+    com.abueammar.tinycast:
       ascii_mode: true
     net.kovidgoyal.kitty:
       ascii_mode: true
