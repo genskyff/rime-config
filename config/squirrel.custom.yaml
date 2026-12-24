@@ -19,6 +19,8 @@ patch:
       ascii_mode: true
     net.kovidgoyal.kitty:
       ascii_mode: true
+    com.superlogical.rex:
+      ascii_mode: true
 
   style:
     color_scheme: mac_light
